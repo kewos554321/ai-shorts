@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//root/Documents/openclaw/jobs/ai-digest/**)",
+      "WebFetch(domain:app.klingai.com)",
+      "WebFetch(domain:www.atlascloud.ai)",
+      "WebSearch",
+      "WebFetch(domain:docs.pollo.ai)",
+      "WebFetch(domain:pollo.ai)",
+      "WebFetch(domain:kie.ai)",
+      "WebFetch(domain:mr-collins-llb.medium.com)",
+      "WebFetch(domain:klingai.com)",
+      "WebFetch(domain:blog.segmind.com)"
+    ]
+  }
+}

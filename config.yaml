@@ -1,0 +1,84 @@
+# ── auto-shorts configuration ─────────────────────────────────────────────────
+
+# ── LLM Provider ─────────────────────────────────────────────────────────────
+# Switch between "deepseek" and "claude" here
+llm:
+  provider: "deepseek"                 # deepseek | claude
+
+deepseek:
+  api_key: ""                          # or set DEEPSEEK_API_KEY env var
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-chat"
+
+claude:
+  api_key: ""                          # or set ANTHROPIC_API_KEY env var
+  model: "claude-sonnet-4-6"
+
+kling:
+  api_key: ""                          # Kling AI API key
+  api_secret: ""                       # Kling AI API secret (for JWT auth)
+  base_url: "https://api.klingai.com"
+  model: "kling-v1-6"                  # kling-v1 / kling-v1-5 / kling-v1-6
+  mode: "std"                          # std / pro
+  poll_interval: 10                    # seconds between status checks
+  poll_timeout: 600                    # max seconds to wait per clip
+  max_concurrent: 5                    # concurrent clip generation tasks
+
+youtube:
+  client_secrets_file: "credentials/youtube_client_secrets.json"
+  token_file: "credentials/youtube_token.json"
+  channel_id: ""
+
+google_drive:
+  credentials_file: "credentials/gdrive_service_account.json"
+  backup_folder_id: ""                 # Google Drive folder ID for backups
+
+# ── Video Settings ────────────────────────────────────────────────────────────
+video:
+  width: 1080
+  height: 1920                         # 9:16 vertical for Shorts
+  fps: 30
+  max_duration: 35                     # seconds (5+10+10+5 = 30s + buffer)
+  format: "mp4"
+
+# ── Content Settings ──────────────────────────────────────────────────────────
+content:
+  language: "zh-TW"                    # primary narration language
+  series_name: "Dark Facts"
+  niche: "psychology_dark_facts"
+
+  # Topic categories to rotate through
+  categories:
+    - psychology             # mind-blowing psychology facts
+    - dark_facts             # disturbing real-world facts
+
+  # Custom script injection: put .txt or .json files here to override AI generation
+  custom_scripts_dir: "custom_scripts"
+
+  # How many clips to generate per video
+  segments_per_video: 4               # each ~10s clip from Kling
+
+# ── TTS Settings ─────────────────────────────────────────────────────────────
+tts:
+  provider: "edge_tts"                 # edge_tts (free) / elevenlabs
+  edge_tts:
+    voice_zh: "zh-TW-HsiaoChenNeural"  # kept for reference, not used
+    voice_en: "en-US-ChristopherNeural" # deep, calm narrator voice — good for dark/documentary tone
+  elevenlabs:
+    api_key: ""
+    voice_id: ""
+
+# ── Paths ─────────────────────────────────────────────────────────────────────
+paths:
+  tmp_dir: "tmp"
+  output_dir: "output"
+  logs_dir: "logs"
+  log_file: "logs/auto-shorts.log"
+
+# ── Upload Behaviour ──────────────────────────────────────────────────────────
+upload:
+  privacy: "private"                   # public / unlisted / private
+  category_id: "27"                    # 27 = Education
+  made_for_kids: false
+  # Delete local files after successful GDrive backup
+  cleanup_after_backup: true

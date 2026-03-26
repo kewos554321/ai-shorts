@@ -1,0 +1,31 @@
+# HTTP (used for DeepSeek API calls — OpenAI-compatible, no extra SDK needed)
+httpx>=0.27.0
+
+# AI / LLM (only needed if llm.provider = "claude")
+# anthropic>=0.40.0
+
+# Video generation (Phase 2)
+moviepy>=1.0.3
+ffmpeg-python>=0.2.0
+
+# TTS
+edge-tts>=6.1.9
+
+# Subtitles (Phase 2)
+faster-whisper>=1.0.0
+
+# YouTube upload (Phase 3) + Google Drive backup (Phase 4)
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
+google-auth>=2.23.0
+
+# Config / utilities
+pyyaml>=6.0.1
+python-dotenv>=1.0.0
+
+# Scheduling (Phase 5)
+APScheduler>=3.10.4
+
+# JWT for Kling auth
+PyJWT>=2.8.0

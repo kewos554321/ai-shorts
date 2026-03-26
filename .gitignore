@@ -1,0 +1,10 @@
+tmp/
+output/
+logs/
+__pycache__/
+*.pyc
+.env
+!.env.example
+credentials/*.json
+custom_scripts/*.txt
+custom_scripts/*.done

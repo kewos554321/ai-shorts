@@ -1,0 +1,52 @@
+{
+  "title": "The Disease That Eats Your Sleep Until You Die",
+  "description": "Imagine a disease that robs you of sleep completely, leading to a terrifying end. This rare condition is 100% fatal. #Psychology #DarkFacts #MindBlown #Shorts #Facts #Sleep #Horror",
+  "tags": [
+    "psychology",
+    "dark facts",
+    "mind blowing",
+    "scary facts",
+    "did you know",
+    "shorts",
+    "facts",
+    "sleep",
+    "horror",
+    "medical"
+  ],
+  "category": "dark_facts",
+  "topic": "The disease that makes you unable to sleep — until you die",
+  "segments": [
+    {
+      "id": "s1",
+      "type": "hook",
+      "narration": "There is a disease that completely destroys your ability to sleep. You will stay awake until your body and mind collapse.",
+      "kling_prompt": "Extreme close-up of a person's exhausted, terrified face staring directly into the camera, dark circles under their eyes, cold sweat on skin, stark blue and grey lighting, cinematic vertical 9:16, photorealistic, atmospheric dread",
+      "duration": 5,
+      "is_english": true
+    },
+    {
+      "id": "s2",
+      "type": "explanation",
+      "narration": "It's called Fatal Familial Insomnia. A rare genetic prion disease that attacks the thalamus in your brain. This area controls sleep, and as it deteriorates, sleep becomes impossible.",
+      "kling_prompt": "Dark, abstract visual of a brain scan with the thalamus region highlighted in a sickly, pulsing red, surrounded by creeping black decay, moody shadows, vertical 9:16, cinematic and unsettling",
+      "duration": 10,
+      "is_english": true
+    },
+    {
+      "id": "s3",
+      "type": "example",
+      "narration": "Victims experience months of total insomnia, descending into hallucinations, paranoia, and dementia. Their bodies waste away while their minds remain trapped in a waking nightmare.",
+      "kling_prompt": "Slow-motion shot of a person's trembling hands trying to grasp a bedsheet, shadows dancing on the wall, low warm light from a single lamp, conveying exhaustion and madness, vertical 9:16, cinematic",
+      "duration": 10,
+      "is_english": true
+    },
+    {
+      "id": "s4",
+      "type": "cta",
+      "narration": "There is no cure. Once symptoms start, death from complete exhaustion is inevitable.",
+      "kling_prompt": "A single, empty bed in a dark room, moonlight streaming through a window, creating long, haunting shadows, vertical 9:16, photorealistic, deeply atmospheric and final",
+      "duration": 5,
+      "is_english": true
+    }
+  ]
+}
